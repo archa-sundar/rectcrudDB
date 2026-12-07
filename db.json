@@ -1,0 +1,68 @@
+{
+  "students": [
+    {
+      "name": "Archa Sundar",
+      "email": "archasundar09@gmail.com",
+      "phone": "8129430156",
+      "age": "22",
+      "course": "mearn",
+      "address": "absiyu",
+      "id": "HvW1_De0EU8"
+    },
+    {
+      "name": "vaishnavi",
+      "email": "sdhjtwe",
+      "phone": "236743741",
+      "age": "21",
+      "course": "sbwqgo",
+      "address": "heqtgwuot",
+      "id": "8RvsECPjpDU"
+    },
+    {
+      "name": "xbasdf",
+      "email": "adsjfgd",
+      "phone": "156231",
+      "age": "23",
+      "course": "sabndg dewuiqt",
+      "address": "dhurfteqw",
+      "id": "rbl1eVVwGe0"
+    },
+    {
+      "name": "archa",
+      "email": "archasundar09@gmail.com",
+      "phone": "512639",
+      "age": "23",
+      "course": "sqedj",
+      "address": "adfewtj",
+      "id": "653biLEs-YY"
+    },
+    {
+      "name": "bafwtqe",
+      "email": "swqjgeui",
+      "phone": "5236835",
+      "age": "32",
+      "course": "dshuqw",
+      "address": "dbqhwj",
+      "id": "B89uHgbWwp4"
+    },
+    {
+      "name": "",
+      "email": "",
+      "phone": "",
+      "age": "",
+      "course": "",
+      "address": "",
+      "id": "-FKZNRSuPnk"
+    },
+    {
+      "name": "",
+      "email": "",
+      "phone": "",
+      "age": "",
+      "course": "",
+      "address": "",
+      "id": "nGBy0j7BNtI"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
